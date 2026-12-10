@@ -1,0 +1,35 @@
+name: lan_share
+description: Serverless, mutually authenticated LAN text and file sharing.
+publish_to: none
+version: 2.0.0+2
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cryptography: ^2.7.0
+  flutter_secure_storage: ^9.2.2
+  file_picker: ^8.1.2
+  path_provider: ^2.1.4
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+  open_filex: ^4.5.0
+  basic_utils: ^5.7.0
+  share_plus: ^10.0.0
+  permission_handler: ^11.3.1
+  screenshot: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Optional: bundle a geometric typeface (e.g. Outfit) for the full look.
+  # fonts:
+  #   - family: Outfit
+  #     fonts:
+  #       - asset: assets/Outfit-Regular.ttf
+  #       - asset: assets/Outfit-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/Outfit-Bold.ttf
+  #         weight: 700
+  # then set fontFamily: 'Outfit' in theme() in main.dart
